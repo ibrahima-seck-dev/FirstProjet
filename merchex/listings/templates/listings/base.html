@@ -1,0 +1,25 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    
+    <title>Merchex</title>
+</head>
+<link rel="stylesheet" href="{% static 'listings/styles.css' %}" />
+
+<body>
+    <nav>
+        <a href="{% url 'band-list' %}">List des Groupe</a>
+        <a href="{% url 'listings' %}">Liste</a>
+        <a href="{% url 'band-create' %}">Creer un nouveau groupe</a>
+        <a href="{% url 'listing-create' %}">Creer une nouvelle annoce </a>
+    </nav>
+    
+    {% block content %} {% endblock  %}
+</body>
+</html>
+
+
+
+        

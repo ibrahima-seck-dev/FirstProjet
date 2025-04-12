@@ -1,0 +1,3 @@
+env/
+requirements
+db.sqlite3

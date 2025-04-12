@@ -1,0 +1,16 @@
+{% extends 'listings/base.html'%}
+
+
+{% block content    %}
+
+<form action="" novalidate>
+{% csrf_token %}
+
+{{ form.as_p }}
+<input type="submit" value="Modifier">
+
+</form>
+
+
+
+{% endblock %}
